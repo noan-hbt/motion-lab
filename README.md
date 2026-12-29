@@ -8,6 +8,8 @@ Six outils de production vidéo. Le choix du moteur dépend du type de scène et
 
 ![Sept scènes verticales produites avec le moteur 3D Dark Explainer](images/planche.jpg)
 
+[Voir le montage de cinq rendus fixes (MP4, 10 s)](https://github.com/noan-hbt/motion-lab/raw/refs/heads/main/rendus.mp4)
+
 Un fichier JSON décrit la succession des plans, la voix et les sous-titres. Deux styles partagent ce format. Le premier anime des objets en volume sur fond sombre. Le second met en scène des personnages dans des décors éclairés par des sources ponctuelles.
 
 **Chaîne de rendu** · JSON → scènes WebGL → montage et son avec FFmpeg.
